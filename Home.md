@@ -6,7 +6,7 @@
 在本遊戲中可以切換兩個視角：自由視角以及滑輪視角。兩個視角透過鍵盤上的X鍵做切換。  
 
 ### Free Camera
-
+![image](https://github.com/tragedymaker/ICG2020-Project-B/blob/master/img/free_camera.gif)
 透過鍵盤的上下左右鍵分別控制相機的移動，再利用滑鼠的點擊拖曳來完成相機的轉動。
 
 ### Trolley Camera
