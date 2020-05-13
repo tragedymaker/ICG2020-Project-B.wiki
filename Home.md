@@ -30,7 +30,7 @@
 ## Detection  
 在貨車載貨處放上三個plane，並在plane上放置trigger detection，當觸發後1.5秒時更改該物品的一個bool值，此舉是為了防止萬一物品被扔到車上經過一些翻轉後又掉落但卻被誤判為已經放上車子。  
 當三個物品都被放上車後遊戲即結束。  
-![image](https://github.com/tragedymaker/ICG2020-Project-B)  
+![image](https://github.com/tragedymaker/ICG2020-Project-B/blob/master/img/code02.JPG)  
 
 ## Scenes  
 我們從Assets store上下載了一些packages下來作測試。
