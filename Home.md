@@ -33,7 +33,9 @@
 ![image](https://github.com/tragedymaker/ICG2020-Project-B/blob/master/img/code02.JPG)  
 
 # Extra Credit  
-我們從Assets store上下載了一些packages下來作測試。  
+我們從Asset Store裡面下載Skybox相關的圖片，然後在asset裡面建立一個material，Shader選擇skybox > 6slided，再將六面的圖片套用上，但沒有改變Lightning的設定。  
+地面的部分則是下載木頭花紋的圖片，創立一個Quad，設定大小，將材質套用上。如果想要花紋不隨scale降低解析，可以調整Tiling的數值。   
+ 
 
 # Problems  
 1.因為對於joint的概念還不是很熟悉，因此當初在作滑輪鉤子與貨物的時候反覆看了上課影片很多次，也作了許多次嘗試錯誤，才終於勉強把整個吊掛系統弄起來，但還是有些地方不是很滿意。  
