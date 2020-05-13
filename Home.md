@@ -32,5 +32,15 @@
 當三個物品都被放上車後遊戲即結束。  
 ![image](https://github.com/tragedymaker/ICG2020-Project-B/blob/master/img/code02.JPG)  
 
-## Scenes  
-我們從Assets store上下載了一些packages下來作測試。
+# Extra Credit  
+我們從Assets store上下載了一些packages下來作測試。  
+
+# Problems  
+1.因為對於joint的概念還不是很熟悉，因此當初在作滑輪鉤子與貨物的時候反覆看了上課影片很多次，也作了許多次嘗試錯誤，才終於勉強把整個吊掛系統弄起來，但還是有些地方不是很滿意。  
+比如說移動滑輪時鉤子的鐘擺特別的緩慢、或者是鉤子有時會歪向一邊、以及鉤子與貨物連接端的線不是吊在鉤子上而是吊在鉤子質心上，使得吊掛時看起來有點詭異。  
+
+# Contribution
+遊戲設計：邱筠雅、魏士傑  
+程式部分：魏士傑  
+背景：邱筠雅  
+
